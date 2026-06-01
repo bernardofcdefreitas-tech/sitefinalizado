@@ -1,0 +1,323 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #ececec;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 45px;
+    color: #0B8F4D;
+    font-weight: bold;
+    line-height: 75px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+
+    text-decoration: none;
+    color: #0B8F4D;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #005f32;
+    transform: scale(1.05);
+}
+
+.conteiner {
+
+    padding: 0px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 0px 15px rgb(4, 68, 15);
+}
+
+
+a {
+    color: blue;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+    text-decoration: none;
+    font-size: 15px;
+
+}
+
+.nav-1 {
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    gap: 16px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+#main-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+
+.card-bone {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0B8F4D;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    border: solid 2px black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    max-height: 600px;
+}
+
+.div-bone {
+    display: flex;
+    max-height: 300px;
+    padding: 15px;
+    width: 100%;
+    height: 30vh;
+    background-image: url(../imagens/produtos/bonesport-preto.png);
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.button-bone {
+    display: flex;
+    padding: 4px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.h2-bone {
+    color: black;
+    display: flex;
+    padding: 10px;
+    font-size: 18px
+}
+
+.card-polo {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0B8F4D;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    border: solid 2px black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    max-height: 600px;
+}
+
+.div-polo {
+    display: flex;
+    max-height: 300px;
+    padding: 15px;
+    width: 100%;
+    height: 30vh;
+    background-image: url(../imagens/produtos/pololacoste-verde.png);
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.button-polo {
+    display: flex;
+    padding: 4px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.h2-polo {
+    color: black;
+    display: flex;
+    padding: 10px;
+    font-size: 18px
+}
+
+p {
+    color: rgb(0, 0, 0);
+}
+
+.card-chinelo {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0B8F4D;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    border: solid 2px black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    max-height: 600px;
+}
+
+.div-chinelo {
+    display: flex;
+    max-height: 300px;
+    padding: 15px;
+    width: 100%;
+    height: 30vh;
+    background-image: url(../imagens/produtos/chinelo-slide.png);
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+
+
+.h2-chinelo {
+    color: rgb(0, 0, 0);
+    display: flex;
+    padding: 10px;
+    font-size: 18px
+}
+
+.card-agasalho {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0B8F4D;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    border: solid 2px black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    max-height: 600px;
+}
+
+.div-agasalho {
+    display: flex;
+    max-height: 300px;
+    padding: 15px;
+    width: 100%;
+    height: 30vh;
+    background-image: url(../imagens/produtos/agasalho-miami-open.png);
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.h2-agasalho {
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    font-size: 18px
+}
+
+ .btn-success {
+    color: rgb(0, 0, 0) !important;
+    background-color: #006f3b !important;
+    border-radius: 15px;
+    border: none;
+    width: 200px;
+    height: 55px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+
+.btn-primary:hover {
+    background-color: #006f3b !important;
+    transform: translateY(-3px) !important;
+}
+
+.col-12 {
+
+    display: flex;
+    justify-content: center;
+}
+
+
+footer {
+    margin-top: 80px;
+    background-color: #dfeadf;
+    border-top: 2px solid #008f4c;
+    padding: 40px;
+    text-align: center;
+}
+
+footer h2 {
+    color: #008f4c;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+footer a {
+    color: #008f4c !important;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+/* TABLET - 2 cards lado a lado */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .main-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DESKTOP - 4 cards lado a lado */
+@media (min-width:1024px) {
+    .main-produtos {
+        display: flex;
+        flex-wrap: wrap block;
+
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+
+}
